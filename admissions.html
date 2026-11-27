@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admissions at Silverpine University — requirements, application steps, tuition, and FAQ.">
+  <title>Admissions — Silverpine University</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Silverpine <span>University</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" style="--page-image: url('../images/graduation.jpg')">
+      <div class="container">
+        <h1>Admissions</h1>
+        <p>Applications for the fall intake are open until August 15.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Who can apply</h2>
+        <div class="card-grid">
+          <article class="card card-plain">
+            <h3>Diploma programs</h3>
+            <p>High school diploma (or equivalent) with a passing grade in English and mathematics.</p>
+          </article>
+          <article class="card card-plain">
+            <h3>Bachelor's programs</h3>
+            <p>High school diploma with an average of 70% or higher, including the program's two prerequisite subjects.</p>
+          </article>
+          <article class="card card-plain">
+            <h3>Master's programs</h3>
+            <p>A four-year bachelor's degree in a related field with a B average or better.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gray">
+      <div class="container">
+        <h2 class="section-title">How to apply</h2>
+        <ol class="timeline">
+          <li><span class="year">Step 1</span> — Create an account on the admissions portal and choose your program.</li>
+          <li><span class="year">Step 2</span> — Upload your transcripts, diploma, and proof of English.</li>
+          <li><span class="year">Step 3</span> — Pay the $75 application fee (waived for scholarship applicants).</li>
+          <li><span class="year">Step 4</span> — Receive a decision by email within four weeks of a complete file.</li>
+        </ol>
+        <p>International applicants add one step: a credential evaluation of foreign transcripts.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Tuition & fees (per year)</h2>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Program group</th>
+              <th>In-state</th>
+              <th>Out-of-state / international</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Diploma programs</td>
+              <td>$3,600</td>
+              <td>$8,900</td>
+            </tr>
+            <tr>
+              <td>Arts, education, sciences</td>
+              <td>$5,200</td>
+              <td>$12,400</td>
+            </tr>
+            <tr>
+              <td>Business & health sciences</td>
+              <td>$6,800</td>
+              <td>$15,100</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Fees include the student centre, library, and athletics pass. Residence and meal plans are billed separately.</p>
+      </div>
+    </section>
+
+    <section class="section section-gray">
+      <div class="container">
+        <h2 class="section-title">Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is the application deadline?</summary>
+            <p>August 15 for the fall intake and December 15 for the spring intake. Late files are reviewed if space remains.</p>
+          </details>
+          <details>
+            <summary>Do you offer scholarships?</summary>
+            <p>Yes — entrance scholarships from $1,000 to $5,000 a year are awarded on academic average, with separate awards for community leadership.</p>
+          </details>
+          <details>
+            <summary>Can I transfer credits from another college?</summary>
+            <p>Up to 50% of a diploma or degree can be transferred after a transcript review by the registrar's office.</p>
+          </details>
+          <details>
+            <summary>Is housing guaranteed?</summary>
+            <p>First-year students who apply before June 1 are guaranteed a residence room. Upper years are placed by lottery.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Apply now (demo form)</h2>
+        <p class="section-intro">This form is for the assignment only — it checks your entries but does not send anything.</p>
+        <form class="form" data-validate novalidate>
+          <div class="form-group">
+            <label for="app-name">Full name <span class="required-star">*</span></label>
+            <input type="text" id="app-name" name="name" required>
+            <p class="error-text"></p>
+          </div>
+          <div class="form-group">
+            <label for="app-email">Email <span class="required-star">*</span></label>
+            <input type="email" id="app-email" name="email" required>
+            <p class="error-text"></p>
+          </div>
+          <div class="form-group">
+            <label for="app-program">Program</label>
+            <select id="app-program" name="program">
+              <option value="">Choose a program</option>
+              <option>Computer Science</option>
+              <option>Business Administration</option>
+              <option>Education</option>
+              <option>Engineering</option>
+              <option>Graphic Design</option>
+              <option>Nursing</option>
+            </select>
+            <p class="error-text"></p>
+          </div>
+          <div class="form-group">
+            <label for="app-message">Why this program? <span class="required-star">*</span></label>
+            <textarea id="app-message" name="message" required></textarea>
+            <p class="error-text"></p>
+          </div>
+          <button class="btn btn-gold" type="submit">Submit application</button>
+          <p class="form-status success-text"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Silverpine University</h4>
+          <p>14 Cedar Ridge Road, Silverpine, SP 40218<br>Knowledge. Character. Community. since 1965.</p>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <a href="about.html">About</a>
+          <a href="courses.html">Courses</a>
+          <a href="admissions.html">Admissions</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h4>Photo credits</h4>
+          <p>Photos via Wikimedia Commons and Flickr under CC BY / CC0 licenses. Full credits in IMAGE-CREDITS.md.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; <span id="year">2026</span> Silverpine University. Student assignment project — fictional institution.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
