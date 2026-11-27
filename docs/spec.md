@@ -7,7 +7,7 @@
 ## 1. Project Identity
 
 - Fictional institution: **Harambee University**, Karatina, Nyeri County, Kenya
-- Motto: **"Elimu ni nguvu"** (Education is strength); tagline line repeated in the footer
+- Motto: **"Elimu ni mwanga"** (Education is light); repeated in the footer and hero
 - Palette: navy `#1b2a4a`, accent gold `#c9a227`, light gray `#f4f6f8`, white
 - Typography: system font stack (Arial/Helvetica) — no web fonts, so the site works offline
 - Simple, clean styling suitable for grading: clear structure, readable names, no clever tricks
@@ -54,12 +54,13 @@ campus. Each page's alt text describes what the photo actually shows.
 |---|---|---|
 | `campus-hero.jpg` | index.html hero (CSS background) | Aerial view of Strathmore University Keri campus, Strathmore University Kenya, CC BY-SA 4.0 (Wikimedia Commons) |
 | `campus-main.jpg` | about.html hero + figure | Strathmore University Student Centre, Strathmore University Kenya, CC BY-SA 4.0 (Wikimedia Commons) |
-| `students-campus.jpg` | index.html (campus life), courses.html (Engineering) | Students, Wayamo Foundation, CC BY-SA 2.0 (Flickr) |
+| `students-campus.jpg` | courses.html (Computer Science) | Students, Wayamo Foundation, CC BY-SA 2.0 (Flickr) |
 | `orientation.jpg` | about.html (campus life), courses.html (Education) | Tree Planting Day at Chiromo Campus, Aaron.odanga, CC BY-SA 4.0 (Wikimedia Commons) |
 | `library.jpg` | courses.html hero | JKUAT Juja Campus Main Library, Stephenwanjau, CC BY-SA 3.0 (Wikimedia Commons) |
-| `lecture-hall.jpg` | index.html (academics), courses.html (Computer Science) | University cross-culture Week heritage presentation, Joseph, CC BY-SA 4.0 (Wikimedia Commons) |
+| `lecture-hall.jpg` | index.html (campus life) | University cross-culture Week heritage presentation, Joseph, CC BY-SA 4.0 (Wikimedia Commons) |
 | `graduation.jpg` | admissions.html hero, index.html (admissions), courses.html (Business) | SICSS Nairobi 2026 group photo, Queen Asali, CC BY-SA 4.0 (Wikimedia Commons) |
 | `campus-gate.jpg` | contact.html hero + figure, courses.html (Nursing) | JKUAT Main Campus Gate A, Onsomu, CC BY-SA 4.0 (Wikimedia Commons) |
+| `kenyatta-gate.jpg` | index.html (academics), courses.html (Engineering) | Kenyatta University, Rotsee2, CC BY-SA 3.0 (Wikimedia Commons) |
 
 Photos are downscaled to at most 1600px wide (`tools/resize-images.ps1`) so the whole site stays about 3 MB and runs offline. Full attribution strings are in `IMAGE-CREDITS.md`, and a credits line appears in the footer of every page.
 

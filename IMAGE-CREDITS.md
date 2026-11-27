@@ -15,6 +15,7 @@ https://creativecommons.org/licenses/
 | `lecture-hall.jpg` | Kenya Pokomo wear; University cross-culture Week heritage presentation | Joseph (Yournextdoor) | CC BY-SA 4.0 | https://commons.wikimedia.org/w/index.php?curid=87504097 |
 | `graduation.jpg` | Wikimedia User Group at 2026 Summer Institutes in Computational Social Science (SICSS), Nairobi | Queen Asali | CC BY-SA 4.0 | https://commons.wikimedia.org/w/index.php?curid=194089402 |
 | `campus-gate.jpg` | JKUAT Main Campus Gate A | Onsomu | CC BY-SA 4.0 | https://commons.wikimedia.org/w/index.php?curid=85103307 |
+| `kenyatta-gate.jpg` | Kenyatta University | Rotsee2 | CC BY-SA 3.0 | https://commons.wikimedia.org/w/index.php?curid=6074156 |
 
 Attribution notes:
 
@@ -23,8 +24,8 @@ Attribution notes:
 - CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
 
 All photos show real Kenyan campuses, students, and staff (Strathmore,
-University of Nairobi, JKUAT, SICSS Nairobi) because the site needs
-authentic Kenyan imagery. "Harambee University" is a fictional university
+University of Nairobi, Kenyatta University, JKUAT, SICSS Nairobi) because
+the site needs authentic Kenyan imagery. "Harambee University" is a fictional university
 invented for this assignment — the photos stand in for its campus, and each
 caption names the real source. Swap in your own school's photos (and update
 this file) if your assignment expects that. Photos are downscaled to at
