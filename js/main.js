@@ -59,6 +59,15 @@ document.addEventListener("DOMContentLoaded", function () {
     stats.forEach(function (el) {
       observer.observe(el);
     });
+    /* Safety net: if a counter never reaches its final value
+       (e.g. the element was never scrolled into view), show it after 2s. */
+    setTimeout(function () {
+      stats.forEach(function (el) {
+        if (el.textContent !== el.dataset.target) {
+          el.textContent = el.dataset.target;
+        }
+      });
+    }, 2000);
   } else {
     stats.forEach(countUp);
   }
