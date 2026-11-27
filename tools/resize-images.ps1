@@ -10,9 +10,11 @@ Add-Type -AssemblyName System.Drawing
 $maxWidth = 1600
 $quality = 80
 $files = @(
-  "images/campus-hero.jpg",
   "images/campus-main.jpg",
-  "images/campus-gate.jpg"
+  "images/campus-gate.jpg",
+  "images/graduation.jpg",
+  "images/lecture-hall.jpg",
+  "images/library.jpg"
 )
 
 $encoder = [System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() |

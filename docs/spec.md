@@ -43,22 +43,25 @@
 4. Stat numbers on the home page count up when scrolled into view (IntersectionObserver), with a 2-second safety net that shows final values if an element is never animated.
 5. Contact form + admissions apply form: block submit when required fields are empty/whitespace or email fails a simple regex; show inline errors with `role="alert"` and `aria-describedby`; show a `role="status"` success message on valid submit (no backend).
 
-## 6. Images (researched, CC BY / CC0 licensed)
+## 6. Images (researched, Kenyan, CC licensed)
 
-Downloaded into `images/` with filenames:
+Downloaded into `images/` with filenames. All photos show real Kenyan
+campuses, students, and staff (Strathmore, University of Nairobi, JKUAT,
+SICSS Nairobi) — Harambee University is fictional, so these stand in for its
+campus. Each page's alt text describes what the photo actually shows.
 
-| File | Used on | Source / License |
+| File | Used on | Source / Licence |
 |---|---|---|
-| `campus-hero.jpg` | index.html hero (CSS background) | Langston University – Campus Building, 2C2K Photography, CC BY 2.0 (Wikimedia Commons) |
-| `campus-main.jpg` | about.html | Rutgers University campus building in April, Tomwsulcer, CC0 1.0 (Wikimedia Commons) |
-| `students-campus.jpg` | index.html (campus life) | Campus Fall 2013 48, COD Newsroom, CC BY 2.0 (Flickr) |
-| `orientation.jpg` | about.html (student life) | New Student Orientation Fall 2013 47, COD Newsroom, CC BY 2.0 (Flickr) |
-| `library.jpg` | courses.html | Studious Students, starmanseries, CC BY 2.0 (Flickr) |
-| `lecture-hall.jpg` | courses.html | Lecture Hall, Accretion Disc, CC BY 2.0 (Flickr) |
-| `graduation.jpg` | admissions.html | Graduation 2014 – Day 1, University of Essex, CC BY 2.0 (Flickr) |
-| `campus-gate.jpg` | contact.html | Stockholm University campus building, Astra Travasso, CC BY 4.0 (Wikimedia Commons) |
+| `campus-hero.jpg` | index.html hero (CSS background) | Aerial view of Strathmore University Keri campus, Strathmore University Kenya, CC BY-SA 4.0 (Wikimedia Commons) |
+| `campus-main.jpg` | about.html hero + figure | Strathmore University Student Centre, Strathmore University Kenya, CC BY-SA 4.0 (Wikimedia Commons) |
+| `students-campus.jpg` | index.html (campus life), courses.html (Engineering) | Students, Wayamo Foundation, CC BY-SA 2.0 (Flickr) |
+| `orientation.jpg` | about.html (campus life), courses.html (Education) | Tree Planting Day at Chiromo Campus, Aaron.odanga, CC BY-SA 4.0 (Wikimedia Commons) |
+| `library.jpg` | courses.html hero | JKUAT Juja Campus Main Library, Stephenwanjau, CC BY-SA 3.0 (Wikimedia Commons) |
+| `lecture-hall.jpg` | index.html (academics), courses.html (Computer Science) | University cross-culture Week heritage presentation, Joseph, CC BY-SA 4.0 (Wikimedia Commons) |
+| `graduation.jpg` | admissions.html hero, index.html (admissions), courses.html (Business) | SICSS Nairobi 2026 group photo, Queen Asali, CC BY-SA 4.0 (Wikimedia Commons) |
+| `campus-gate.jpg` | contact.html hero + figure, courses.html (Nursing) | JKUAT Main Campus Gate A, Onsomu, CC BY-SA 4.0 (Wikimedia Commons) |
 
-Photos are downscaled to at most 1600px wide (`tools/resize-images.ps1`) so the whole site stays under ~2 MB and runs offline. Full attribution strings are in `IMAGE-CREDITS.md`, and a credits line appears in the footer of every page. The photos depict other real campuses; Harambee University is fictional.
+Photos are downscaled to at most 1600px wide (`tools/resize-images.ps1`) so the whole site stays about 3 MB and runs offline. Full attribution strings are in `IMAGE-CREDITS.md`, and a credits line appears in the footer of every page.
 
 ## 7. Non-Functional Requirements
 

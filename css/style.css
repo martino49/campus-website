@@ -214,7 +214,7 @@ ul {
 /* Per-page hero photos. The URL lives here (not inline) because a
    var() used in a rule resolves against THIS stylesheet's folder. */
 .page-hero-about     { --page-image: url("../images/campus-main.jpg"); }
-.page-hero-courses   { --page-image: url("../images/lecture-hall.jpg"); }
+.page-hero-courses   { --page-image: url("../images/library.jpg"); }
 .page-hero-admissions { --page-image: url("../images/graduation.jpg"); }
 .page-hero-contact   { --page-image: url("../images/campus-gate.jpg"); }
 
