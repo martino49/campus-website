@@ -1,0 +1,547 @@
+/* ============================================================
+   Silverpine University — campus website stylesheet
+   Plain CSS, no frameworks. Sections:
+   1. Custom properties  2. Reset/base  3. Header & nav
+   4. Buttons  5. Hero & page headers  6. Stats  7. Cards
+   8. Tables  9. Forms  10. Timeline & FAQ  11. Footer
+   12. Responsive (<= 768px)
+   ============================================================ */
+
+/* 1. Custom properties ---------------------------------------- */
+:root {
+  --navy: #1b2a4a;
+  --navy-light: #2c3f66;
+  --gold: #c9a227;
+  --gold-dark: #a8871d;
+  --gray: #f4f6f8;
+  --gray-dark: #dde3ea;
+  --text: #26303d;
+  --white: #ffffff;
+  --max-width: 1100px;
+  --space: 1rem;
+  --radius: 8px;
+  --font: Arial, Helvetica, "Segoe UI", system-ui, sans-serif;
+}
+
+/* 2. Reset & base ---------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--white);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--navy);
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section {
+  padding: 3rem 0;
+}
+
+.section-gray {
+  background: var(--gray);
+}
+
+.section-title {
+  font-size: 1.75rem;
+  color: var(--navy);
+  margin-bottom: 0.5rem;
+}
+
+.section-intro {
+  color: #55617a;
+  margin-bottom: 2rem;
+  max-width: 60ch;
+}
+
+/* 3. Header & nav ---------------------------------------------- */
+.site-header {
+  background: var(--navy);
+  color: var(--white);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 64px;
+}
+
+.logo {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: var(--white);
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover {
+  border-bottom-color: var(--gold);
+}
+
+.nav-links a.active {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+
+/* Hamburger button — hidden on desktop, shown under 768px */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: 1px solid var(--white);
+  border-radius: var(--radius);
+  color: var(--white);
+  font-size: 1.25rem;
+  line-height: 1;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+}
+
+/* 4. Buttons ---------------------------------------------------- */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: bold;
+  border: 2px solid transparent;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.btn-gold:hover {
+  background: var(--gold-dark);
+}
+
+.btn-outline {
+  border-color: var(--white);
+  color: var(--white);
+}
+
+.btn-outline:hover {
+  background: var(--white);
+  color: var(--navy);
+}
+
+/* 5. Hero & page headers --------------------------------------- */
+.hero {
+  background:
+    linear-gradient(rgba(27, 42, 74, 0.72), rgba(27, 42, 74, 0.72)),
+    url("../images/campus-hero.jpg") center / cover no-repeat;
+  color: var(--white);
+  text-align: center;
+  padding: 5rem 0;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  max-width: 55ch;
+  margin: 0 auto 2rem;
+}
+
+/* Smaller banner used by the four inner pages.
+   Each inner page sets --page-image with an inline style, e.g.
+   style="--page-image: url('../images/campus-main.jpg')" */
+.page-hero {
+  background-color: var(--navy);
+  background-image:
+    linear-gradient(rgba(27, 42, 74, 0.75), rgba(27, 42, 74, 0.75)),
+    var(--page-image, none);
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  padding: 3rem 0;
+}
+
+.page-hero h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* 6. Stats ------------------------------------------------------ */
+.stats {
+  background: var(--gray);
+  padding: 2.5rem 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--navy);
+}
+
+.stat-label {
+  color: #55617a;
+  font-size: 0.95rem;
+}
+
+/* 7. Cards ------------------------------------------------------ */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  border: 1px solid var(--gray-dark);
+  border-radius: var(--radius);
+  background: var(--white);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1.25rem;
+  flex: 1;
+}
+
+.card h3 {
+  color: var(--navy);
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  color: #55617a;
+  margin-bottom: 1rem;
+}
+
+.card-link {
+  color: var(--gold-dark);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.card-link:hover {
+  text-decoration: underline;
+}
+
+/* Simple text card (no image) */
+.card-plain {
+  padding: 1.5rem;
+}
+
+/* 8. Tables ------------------------------------------------------ */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+  margin: 1.5rem 0;
+}
+
+.table th,
+.table td {
+  border: 1px solid var(--gray-dark);
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+
+.table th {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.table tr:nth-child(even) td {
+  background: var(--gray);
+}
+
+/* 9. Forms ------------------------------------------------------ */
+.form {
+  max-width: 560px;
+  background: var(--white);
+  border: 1px solid var(--gray-dark);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.35rem;
+  color: var(--navy);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--gray-dark);
+  border-radius: var(--radius);
+  font: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: 2px solid var(--gold);
+  border-color: var(--gold);
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.required-star {
+  color: #b3261e;
+}
+
+.error-text {
+  color: #b3261e;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+  display: none;
+}
+
+.error-text.show {
+  display: block;
+}
+
+.success-text {
+  color: #1e7d32;
+  font-weight: bold;
+  margin-top: 1rem;
+  display: none;
+}
+
+.success-text.show {
+  display: block;
+}
+
+/* 10. Timeline & FAQ -------------------------------------------- */
+.timeline {
+  list-style: none;
+  border-left: 3px solid var(--gold);
+  padding-left: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.timeline li {
+  margin-bottom: 1.25rem;
+}
+
+.timeline .year {
+  font-weight: bold;
+  color: var(--navy);
+}
+
+.faq {
+  max-width: 720px;
+}
+
+.faq details {
+  border: 1px solid var(--gray-dark);
+  border-radius: var(--radius);
+  background: var(--white);
+  margin-bottom: 0.75rem;
+  padding: 0.75rem 1rem;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: var(--navy);
+}
+
+.faq p {
+  margin-top: 0.5rem;
+  color: #55617a;
+}
+
+/* News list on the homepage */
+.news-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.news-item {
+  border-left: 4px solid var(--gold);
+  background: var(--gray);
+  padding: 1rem 1.25rem;
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.news-date {
+  color: #55617a;
+  font-size: 0.85rem;
+}
+
+/* Figure with caption (image + credit) */
+.figure {
+  margin: 1.5rem 0;
+}
+
+.figure img {
+  border-radius: var(--radius);
+  width: 100%;
+}
+
+.figure figcaption {
+  color: #55617a;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+/* Two-column content row (text + image) */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* 11. Footer ----------------------------------------------------- */
+.site-footer {
+  background: var(--navy);
+  color: var(--white);
+  padding: 2.5rem 0 1.5rem;
+  margin-top: 3rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 2rem;
+}
+
+.footer-grid h4 {
+  color: var(--gold);
+  margin-bottom: 0.75rem;
+}
+
+.footer-grid a {
+  color: var(--white);
+  text-decoration: none;
+  display: block;
+  padding: 0.15rem 0;
+}
+
+.footer-grid a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--navy-light);
+  margin-top: 2rem;
+  padding-top: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #c6cede;
+}
+
+/* 12. Responsive ------------------------------------------------- */
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: var(--navy);
+    flex-direction: column;
+    gap: 0;
+    padding: 0.5rem 20px 1rem;
+  }
+
+  body.nav-open .nav-links {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--navy-light);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+}
