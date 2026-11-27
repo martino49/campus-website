@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>360px overflow check</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #fff; }
+    iframe { width: 360px; height: 800px; border: 1px solid #ccc; margin: 8px; }
+    pre { background: #f4f6f8; padding: 12px; }
+  </style>
+</head>
+<body>
+  <h2>Each real page rendered in a true 360px-wide iframe</h2>
+  <iframe id="f-index" src="../index.html"></iframe>
+  <iframe id="f-about" src="../about.html"></iframe>
+  <iframe id="f-courses" src="../courses.html"></iframe>
+  <iframe id="f-admissions" src="../admissions.html"></iframe>
+  <iframe id="f-contact" src="../contact.html"></iframe>
+  <pre id="results">running</pre>
+
+  <script>
+    var pages = ["index", "about", "courses", "admissions", "contact"];
+    var done = 0;
+    pages.forEach(function (p) {
+      var f = document.getElementById("f-" + p);
+      f.addEventListener("load", function () {
+        var doc = f.contentDocument;
+        var sw = doc.documentElement.scrollWidth;
+        var iw = f.clientWidth;
+        var loaded = doc.title.indexOf("Silverpine") !== -1 && !!doc.querySelector(".site-footer");
+        var extra = "";
+        if (p === "index") {
+          /* Exercise the hamburger menu with real clicks inside the iframe */
+          var toggle = doc.querySelector(".nav-toggle");
+          var before = getComputedStyle(toggle).display;   /* should be block at 360px */
+          toggle.click();
+          var opened = doc.body.classList.contains("nav-open");
+          toggle.click();
+          var closed = !doc.body.classList.contains("nav-open");
+          extra = " hamburger-display=" + before + " opens=" + opened + " closes=" + closed;
+        }
+        document.getElementById("r-" + p).textContent =
+          p + ": scrollWidth=" + sw + " iframeWidth=" + iw + " loaded=" + loaded + extra +
+          (sw > iw + 1 ? "  <-- OVERFLOW" : (loaded ? "  ok" : "  EMPTY"));
+        done++;
+        if (done === pages.length) {
+          var lines = pages.map(function (q) {
+            return document.getElementById("r-" + q).textContent;
+          });
+          document.getElementById("results").textContent = lines.join("\n");
+        }
+      });
+    });
+    pages.forEach(function (p) {
+      var pre = document.createElement("div");
+      pre.id = "r-" + p;
+      document.body.appendChild(pre);
+    });
+  </script>
+</body>
+</html>

@@ -288,11 +288,18 @@ ul {
 }
 
 /* 8. Tables ------------------------------------------------------ */
+/* Wrapper keeps wide tables usable on narrow screens without
+   forcing the page to scroll sideways. */
+.table-scroll {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+}
+
 .table {
   width: 100%;
   border-collapse: collapse;
   background: var(--white);
-  margin: 1.5rem 0;
+  margin: 0;
 }
 
 .table th,
@@ -504,6 +511,10 @@ ul {
 @media (max-width: 768px) {
   .nav-toggle {
     display: block;
+  }
+
+  .table {
+    font-size: 0.9rem;
   }
 
   .nav-links {

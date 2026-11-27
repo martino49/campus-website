@@ -27,6 +27,17 @@ straight from the file system.
 - `docs/spec.md` — the assignment specification this site was built from
 - `docs/superpowers/plans/2026-11-27-campus-website.md` — the implementation plan
 
+## Checking the site (optional)
+
+Small Node/browser helpers used to verify the site — no installs needed:
+
+```bash
+node tools/check-refs.js          # every linked file exists
+node tools/check-consistency.js   # same header/footer/nav on all 5 pages
+node tools/form-selftest.html     # open in a browser: tests form validation
+node tools/iframe-360-check.html  # open in a browser: 360px overflow + hamburger test
+```
+
 ## Customizing for your own school
 
 1. Replace "Silverpine University" with your school's name (find & replace in
