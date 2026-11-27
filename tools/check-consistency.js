@@ -20,7 +20,7 @@ for (const file of pages) {
 
   if (!html.includes('id="year"')) problems.push(`${file}: footer missing year span`);
   if (!html.includes("IMAGE-CREDITS.md")) problems.push(`${file}: footer missing credits line`);
-  if (!html.includes("Silverpine University")) problems.push(`${file}: missing school name`);
+  if (!html.includes("Harambee University")) problems.push(`${file}: missing school name`);
 
   for (const tag of ["header", "nav", "main", "footer"]) {
     if (!new RegExp(`<${tag}[ >]`).test(html) || !html.includes(`</${tag}>`)) {

@@ -15,6 +15,10 @@ document.addEventListener("DOMContentLoaded", function () {
   if (toggle) {
     toggle.addEventListener("click", function () {
       document.body.classList.toggle("nav-open");
+      toggle.setAttribute(
+        "aria-expanded",
+        document.body.classList.contains("nav-open") ? "true" : "false"
+      );
     });
   }
 
@@ -34,8 +38,14 @@ document.addEventListener("DOMContentLoaded", function () {
 
   /* 4. Stat count-up -------------------------------------------- */
   var stats = document.querySelectorAll(".stat-number[data-target]");
+  var started = new Set();
   function countUp(el) {
     var target = parseInt(el.dataset.target, 10);
+    if (isNaN(target)) {
+      el.textContent = el.dataset.target;
+      return;
+    }
+    started.add(el);
     var step = Math.max(1, Math.round(target / 60));
     var current = 0;
     var timer = setInterval(function () {
@@ -44,7 +54,7 @@ document.addEventListener("DOMContentLoaded", function () {
         current = target;
         clearInterval(timer);
       }
-      el.textContent = current;
+      el.textContent = current.toLocaleString("en-KE");
     }, 20);
   }
   if ("IntersectionObserver" in window) {
@@ -59,12 +69,13 @@ document.addEventListener("DOMContentLoaded", function () {
     stats.forEach(function (el) {
       observer.observe(el);
     });
-    /* Safety net: if a counter never reaches its final value
-       (e.g. the element was never scrolled into view), show it after 2s. */
+    /* Safety net: if a counter was never animated (e.g. never scrolled
+       into view), show its final value after 2 seconds. */
     setTimeout(function () {
       stats.forEach(function (el) {
-        if (el.textContent !== el.dataset.target) {
-          el.textContent = el.dataset.target;
+        var target = parseInt(el.dataset.target, 10);
+        if (!started.has(el)) {
+          el.textContent = isNaN(target) ? el.dataset.target : target.toLocaleString("en-KE");
         }
       });
     }, 2000);

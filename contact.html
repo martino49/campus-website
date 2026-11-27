@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Contact Silverpine University — address, phone, email, office hours, and a message form.">
-  <title>Contact — Silverpine University</title>
+  <meta name="description" content="Contact Harambee University — address, phone, email, office hours, and a message form.">
+  <title>Contact — Harambee University</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <header class="site-header">
     <div class="container">
-      <a class="logo" href="index.html">Silverpine <span>University</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <a class="logo" href="index.html">Harambee <span>University</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
       <nav>
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
@@ -26,7 +26,7 @@
   </header>
 
   <main>
-    <section class="page-hero" style="--page-image: url('../images/campus-gate.jpg')">
+    <section class="page-hero page-hero-contact">
       <div class="container">
         <h1>Contact us</h1>
         <p>Admissions, general enquiries, and campus visits.</p>
@@ -37,36 +37,36 @@
       <div class="container split">
         <div>
           <h2 class="section-title">Find us</h2>
-          <p>Silverpine University<br>14 Cedar Ridge Road<br>Silverpine, SP 40218</p>
-          <h3 style="margin-top:1.5rem">Admissions office</h3>
-          <p>Phone: <a href="tel:+15550142200">+1 (555) 014-2200</a><br>Email: <a href="mailto:admissions@silverpine.edu">admissions@silverpine.edu</a></p>
-          <h3 style="margin-top:1.5rem">General enquiries</h3>
-          <p>Phone: <a href="tel:+15550142201">+1 (555) 014-2201</a><br>Email: <a href="mailto:info@silverpine.edu">info@silverpine.edu</a></p>
+          <p>Harambee University<br>Karatina&ndash;Mukurwe-ini Road<br>P.O. Box 1013-10103, Karatina, Nyeri County, Kenya</p>
+          <h3 class="subhead">Admissions office</h3>
+          <p>Phone: <a href="tel:+254712345678">+254 712 345 678</a><br>Email: <a href="mailto:admissions@harambee.ac.ke">admissions@harambee.ac.ke</a></p>
+          <h3 class="subhead">General enquiries</h3>
+          <p>Phone: <a href="tel:+254712345679">+254 712 345 679</a><br>Email: <a href="mailto:info@harambee.ac.ke">info@harambee.ac.ke</a></p>
 
-          <h2 class="section-title" style="margin-top:2rem">Office hours</h2>
+          <h2 class="section-title spaced">Office hours</h2>
           <div class="table-scroll">
-          <table class="table">
-            <thead>
-              <tr>
-                <th>Day</th>
-                <th>Hours</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td>Monday – Thursday</td><td>8:30 – 17:00</td></tr>
-              <tr><td>Friday</td><td>8:30 – 15:30</td></tr>
-              <tr><td>Saturday</td><td>10:00 – 14:00 (visits only)</td></tr>
-              <tr><td>Sunday</td><td>Closed</td></tr>
-            </tbody>
-          </table>
+            <table class="table">
+              <thead>
+                <tr>
+                  <th>Day</th>
+                  <th>Hours</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Monday &ndash; Thursday</td><td>8:30 &ndash; 17:00</td></tr>
+                <tr><td>Friday</td><td>8:30 &ndash; 15:30</td></tr>
+                <tr><td>Saturday</td><td>10:00 &ndash; 14:00 (campus visits)</td></tr>
+                <tr><td>Sunday</td><td>Closed</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
         <div>
           <figure class="figure">
-            <img src="images/campus-gate.jpg" alt="The main campus building seen from the entrance road">
-            <figcaption>The main campus from the entrance road. Photo: Astra Travasso, CC BY 4.0.</figcaption>
+            <img src="images/campus-gate.jpg" alt="A modern university building lit at dusk">
+            <figcaption>The main campus at dusk. Photo: Astra Travasso, CC BY 4.0.</figcaption>
           </figure>
-          <p><strong>Note:</strong> the interactive map is out of scope for this assignment — this photo stands in for it. A linked map would normally sit here.</p>
+          <p><strong>Note:</strong> an interactive map is out of scope for this assignment &mdash; this photo stands in for it. A linked map would normally sit here.</p>
         </div>
       </div>
     </section>
@@ -78,26 +78,26 @@
         <form class="form" data-validate novalidate>
           <div class="form-group">
             <label for="c-name">Full name <span class="required-star">*</span></label>
-            <input type="text" id="c-name" name="name" required>
-            <p class="error-text"></p>
+            <input type="text" id="c-name" name="name" required aria-describedby="c-name-error">
+            <p class="error-text" id="c-name-error" role="alert"></p>
           </div>
           <div class="form-group">
             <label for="c-email">Email <span class="required-star">*</span></label>
-            <input type="email" id="c-email" name="email" required>
-            <p class="error-text"></p>
+            <input type="email" id="c-email" name="email" required aria-describedby="c-email-error">
+            <p class="error-text" id="c-email-error" role="alert"></p>
           </div>
           <div class="form-group">
             <label for="c-subject">Subject <span class="required-star">*</span></label>
-            <input type="text" id="c-subject" name="subject" required>
-            <p class="error-text"></p>
+            <input type="text" id="c-subject" name="subject" required aria-describedby="c-subject-error">
+            <p class="error-text" id="c-subject-error" role="alert"></p>
           </div>
           <div class="form-group">
             <label for="c-message">Message <span class="required-star">*</span></label>
-            <textarea id="c-message" name="message" required></textarea>
-            <p class="error-text"></p>
+            <textarea id="c-message" name="message" required aria-describedby="c-message-error"></textarea>
+            <p class="error-text" id="c-message-error" role="alert"></p>
           </div>
           <button class="btn btn-gold" type="submit">Send message</button>
-          <p class="form-status success-text"></p>
+          <p class="form-status success-text" role="status"></p>
         </form>
       </div>
     </section>
@@ -107,8 +107,8 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h4>Silverpine University</h4>
-          <p>14 Cedar Ridge Road, Silverpine, SP 40218<br>Knowledge. Character. Community. since 1965.</p>
+          <h4>Harambee University</h4>
+          <p>Karatina&ndash;Mukurwe-ini Road, P.O. Box 1013-10103,<br>Karatina, Nyeri County, Kenya<br>Elimu ni nguvu &mdash; education is strength.</p>
         </div>
         <div>
           <h4>Quick links</h4>
@@ -119,11 +119,11 @@
         </div>
         <div>
           <h4>Photo credits</h4>
-          <p>Photos via Wikimedia Commons and Flickr under CC BY / CC0 licenses. Full credits in IMAGE-CREDITS.md.</p>
+          <p>Photos via Wikimedia Commons and Flickr under CC BY / CC0 licences. Full credits in IMAGE-CREDITS.md.</p>
         </div>
       </div>
       <div class="footer-bottom">
-        &copy; <span id="year">2026</span> Silverpine University. Student assignment project — fictional institution.
+        &copy; <span id="year">2026</span> Harambee University. Student assignment project &mdash; fictional institution.
       </div>
     </div>
   </footer>

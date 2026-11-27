@@ -48,6 +48,15 @@
         + " email-err=" + errors[1].classList.contains("show")
         + " msg-err=" + errors[2].classList.contains("show")
         + " no-success=" + !status.classList.contains("show"));
+      /* T1b: whitespace-only input still counts as empty */
+      document.getElementById("t-name").value = "   ";
+      document.getElementById("t-email").value = "\t ";
+      document.getElementById("t-msg").value = "  \n ";
+      submit();
+      out.push("T1b whitespace only: name-err=" + errors[0].classList.contains("show")
+        + " email-err=" + errors[1].classList.contains("show")
+        + " msg-err=" + errors[2].classList.contains("show")
+        + " no-success=" + !status.classList.contains("show"));
       /* T2: invalid email -> email error, name clean */
       document.getElementById("t-name").value = "Ann Lee";
       document.getElementById("t-email").value = "not-an-email";

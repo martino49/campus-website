@@ -22,7 +22,8 @@ Attribution notes:
 - CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
 - CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
 
-These photos show real universities because the site needs realistic campus
-imagery. "Silverpine University" is a fictional school invented for this
+These photos show real campuses because the site needs realistic imagery.
+"Harambee University" is a fictional Kenyan university invented for this
 assignment — replace the text, not the photos, if your assignment expects
-your own school's name and pictures.
+your own school's name and pictures. Alt text and captions describe what each
+photo actually shows; the university name belongs only to the site's text.

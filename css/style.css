@@ -12,7 +12,7 @@
   --navy: #1b2a4a;
   --navy-light: #2c3f66;
   --gold: #c9a227;
-  --gold-dark: #a8871d;
+  --gold-dark: #8a6d1a; /* 4.9:1 on white — WCAG AA for links */
   --gray: #f4f6f8;
   --gray-dark: #dde3ea;
   --text: #26303d;
@@ -211,6 +211,13 @@ ul {
   margin-bottom: 0.5rem;
 }
 
+/* Per-page hero photos. The URL lives here (not inline) because a
+   var() used in a rule resolves against THIS stylesheet's folder. */
+.page-hero-about     { --page-image: url("../images/campus-main.jpg"); }
+.page-hero-courses   { --page-image: url("../images/lecture-hall.jpg"); }
+.page-hero-admissions { --page-image: url("../images/graduation.jpg"); }
+.page-hero-contact   { --page-image: url("../images/campus-gate.jpg"); }
+
 /* 6. Stats ------------------------------------------------------ */
 .stats {
   background: var(--gray);
@@ -316,6 +323,15 @@ ul {
 
 .table tr:nth-child(even) td {
   background: var(--gray);
+}
+
+/* Small helpers used by the contact page */
+.subhead {
+  color: var(--navy);
+}
+
+.spaced {
+  margin-top: 2rem;
 }
 
 /* 9. Forms ------------------------------------------------------ */
