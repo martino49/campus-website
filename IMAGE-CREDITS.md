@@ -16,12 +16,18 @@ https://creativecommons.org/licenses/
 | `graduation.jpg` | Wikimedia User Group at 2026 Summer Institutes in Computational Social Science (SICSS), Nairobi | Queen Asali | CC BY-SA 4.0 | https://commons.wikimedia.org/w/index.php?curid=194089402 |
 | `campus-gate.jpg` | JKUAT Main Campus Gate A | Onsomu | CC BY-SA 4.0 | https://commons.wikimedia.org/w/index.php?curid=85103307 |
 | `kenyatta-gate.jpg` | Kenyatta University | Rotsee2 | CC BY-SA 3.0 | https://commons.wikimedia.org/w/index.php?curid=6074156 |
+| `prog-computer.jpg` | Group of students at computers, Al-Nor School | The African Union Mission in Somalia | CC0 1.0 | https://www.rawpixel.com/image/3373070/free-photo-image-rural-women-africa-african |
+| `prog-design.jpg` | Outreach Program at Pro Arte (art studio) | U.S. Embassy South Africa | CC0 1.0 | https://www.rawpixel.com/image/6485817/photo-image-public-domain-woman-people |
+| `prog-classroom.jpg` | Outreach Program at Pro Arte (classroom) | U.S. Embassy South Africa | CC0 1.0 | https://www.rawpixel.com/image/6485813/photo-image-public-domain-woman-people |
+| `prog-lab.jpg` | USAMRUK Malaria Diagnostics and Control Center of Excellence microscopy training | US Army Africa | CC BY 2.0 | https://www.flickr.com/photos/36281822@N08/4092240489 |
 
 Attribution notes:
 
+- CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
 - CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
 - CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
 - CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+- CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
 
 All photos show real Kenyan campuses, students, and staff (Strathmore,
 University of Nairobi, Kenyatta University, JKUAT, SICSS Nairobi) because
