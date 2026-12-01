@@ -1,7 +1,7 @@
 # Spec: Harambee University Campus Website
 
 **For:** Web Development assignment
-**Stack:** Plain HTML5, CSS3, vanilla JavaScript. No frameworks, no build step.
+**Stack:** Plain HTML5 and CSS3 only — no JavaScript, no frameworks, no build step.
 **Deliverable:** A 5-page static campus website that opens by double-clicking `index.html`.
 
 ## 1. Project Identity
@@ -31,17 +31,16 @@
 
 ## 4. Shared Components
 
-- `css/style.css` — CSS custom properties for colors/spacing, reset, `.container` (max-width 1100px), header with `.nav-links`, hamburger for mobile (<=768px), footer, button/card/table/form styles
-- `js/main.js` — mobile menu toggle (with `aria-expanded`), footer year, active nav highlight, stat counters (with safety net), form validation
-- Every page links the same CSS/JS files and repeats the same header and footer
+- `css/style.css` — plain CSS with the colors written directly on each rule (no `:root` variables), reset, `.container` (full width with 20px side gutters), header with `.nav-links`, checkbox-driven "Menu" button for mobile (<=768px), footer, button/card/table/form styles
+- Every page links the same stylesheet and repeats the same header and footer; the current page's nav link carries `class="active"` and the footer year `2026` is plain text
 
-## 5. JavaScript Behavior (vanilla)
+## 5. Behavior Without JavaScript
 
-1. Hamburger button toggles `.nav-open` on the body and flips `aria-expanded`.
-2. Footer copyright year set to current year automatically.
-3. Nav link for the current page gets `.active` based on `location.pathname`.
-4. Stat numbers on the home page count up when scrolled into view (IntersectionObserver), with a 2-second safety net that shows final values if an element is never animated.
-5. Contact form + admissions apply form: block submit when required fields are empty/whitespace or email fails a simple regex; show inline errors with `role="alert"` and `aria-describedby`; show a `role="status"` success message on valid submit (no backend).
+1. The mobile menu is a hidden checkbox (`.nav-toggle-checkbox`) plus a `<label>` "Menu" button; CSS shows `.nav-links` while the checkbox is checked.
+2. The footer copyright year is plain text (`2026`) — edit it once per page.
+3. The current page's nav link carries `class="active"`, set by hand in the HTML.
+4. Stat numbers on the home page are the final values, written directly in the HTML.
+5. Contact form + admissions apply form: the browser's own validation enforces the `required` fields (and the email format) on submit; nothing is sent anywhere.
 
 ## 6. Images (researched, Kenyan, CC licensed)
 
@@ -72,10 +71,10 @@ Photos are downscaled to at most 1600px wide (`tools/resize-images.ps1`) so the 
 
 - Every page uses semantic HTML5 (`header`, `nav`, `main`, `section`, `footer`) and includes `lang="en"`, a `<title>`, and a meta description.
 - Responsive at 360px, 768px, and 1280px; no horizontal scrolling (wide tables scroll inside `.table-scroll`).
-- All internal links relative; every referenced asset (image/css/js/url) exists on disk — verified by `tools/check-refs.js` before hand-off.
+- All internal links relative; every referenced asset (image/css/url) exists on disk — verified by `tools/check-refs.js` before hand-off.
 - No external network requests at runtime (works offline in a classroom).
 - Filenames lowercase, hyphen-separated; no spaces.
-- Form fields link to their error messages via `aria-describedby`; errors are `role="alert"`, the success message is `role="status"`.
+- Form fields use `required` so every browser blocks empty submits with its own message; nothing is sent anywhere.
 
 ## 8. Out of Scope
 

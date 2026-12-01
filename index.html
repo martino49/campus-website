@@ -13,10 +13,11 @@
   <header class="site-header">
     <div class="container">
       <a class="logo" href="index.html">Harambee <span>University</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
+      <label class="nav-toggle" for="nav-toggle">Menu</label>
       <nav>
         <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="courses.html">Courses</a></li>
           <li><a href="admissions.html">Admissions</a></li>
@@ -31,29 +32,30 @@
     <section class="hero">
       <div class="container">
         <h1>Karibu! Welcome to Harambee University</h1>
-        <p>A campus built for curious minds — eighty programmes, dedicated lecturers, and a community that feels like home. Elimu ni mwanga: education is light.</p>
+        <p>Twelve thousand students, eighty programmes, and a green 50-acre campus at the foot of the Aberdares — with lecturers who know your name and classes small enough to ask questions in.</p>
+        <p>Elimu ni mwanga: education is light.</p>
         <a class="btn btn-gold" href="admissions.html">Apply Now</a>
         <a class="btn btn-outline" href="courses.html">Explore Programmes</a>
       </div>
     </section>
 
-    <!-- Stats (animated by js/main.js) -->
+    <!-- Stats -->
     <section class="stats">
       <div class="container stats-grid">
         <div>
-          <div class="stat-number" data-target="12000">0</div>
+          <div class="stat-number">12,000</div>
           <div class="stat-label">Students</div>
         </div>
         <div>
-          <div class="stat-number" data-target="80">0</div>
+          <div class="stat-number">80</div>
           <div class="stat-label">Programmes</div>
         </div>
         <div>
-          <div class="stat-number" data-target="350">0</div>
+          <div class="stat-number">350</div>
           <div class="stat-label">Lecturers</div>
         </div>
         <div>
-          <div class="stat-number" data-target="60">0</div>
+          <div class="stat-number">60</div>
           <div class="stat-label">Clubs & societies</div>
         </div>
       </div>
@@ -70,7 +72,7 @@
             <div class="card-body">
               <h3>Academics</h3>
               <p>Diploma, bachelor's, and master's programmes across six departments, with small classes, hands-on labs, and industry attachment.</p>
-              <a class="card-link" href="courses.html">View programmes &rarr;</a>
+              <a class="card-link" href="courses.html">View programmes →</a>
             </div>
           </article>
           <article class="card">
@@ -78,7 +80,7 @@
             <div class="card-body">
               <h3>Campus Life</h3>
               <p>Sixty clubs, football in the university league, and a green 50-acre campus with residence halls and a student centre.</p>
-              <a class="card-link" href="about.html">Tour the campus &rarr;</a>
+              <a class="card-link" href="about.html">Tour the campus →</a>
             </div>
           </article>
           <article class="card">
@@ -86,7 +88,7 @@
             <div class="card-body">
               <h3>Admissions</h3>
               <p>Applications for the September intake are open. Check the KCSE requirements, deadlines, and HELB scholarship options.</p>
-              <a class="card-link" href="admissions.html">How to apply &rarr;</a>
+              <a class="card-link" href="admissions.html">How to apply →</a>
             </div>
           </article>
         </div>
@@ -125,7 +127,7 @@
       <div class="footer-grid">
         <div>
           <h4>Harambee University</h4>
-          <p>Karatina&ndash;Mukurwe-ini Road, P.O. Box 1013-10103,<br>Karatina, Nyeri County, Kenya<br>Elimu ni mwanga &mdash; education is light.</p>
+          <p>Karatina–Mukurwe-ini Road, P.O. Box 1013-10103,<br>Karatina, Nyeri County, Kenya<br>Elimu ni mwanga — education is light.</p>
         </div>
         <div>
           <h4>Quick links</h4>
@@ -140,11 +142,10 @@
         </div>
       </div>
       <div class="footer-bottom">
-        &copy; <span id="year">2026</span> Harambee University. Student assignment project &mdash; fictional institution.
+        © 2026 Harambee University.
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-</body>
+  </body>
 </html>

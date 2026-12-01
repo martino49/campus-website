@@ -30,14 +30,11 @@
         var loaded = doc.title.indexOf("Harambee") !== -1 && !!doc.querySelector(".site-footer");
         var extra = "";
         if (p === "index") {
-          /* Exercise the hamburger menu with real clicks inside the iframe */
-          var toggle = doc.querySelector(".nav-toggle");
-          var before = getComputedStyle(toggle).display;   /* should be block at 360px */
-          toggle.click();
-          var opened = doc.body.classList.contains("nav-open");
-          toggle.click();
-          var closed = !doc.body.classList.contains("nav-open");
-          extra = " hamburger-display=" + before + " opens=" + opened + " closes=" + closed;
+          /* The CSS-only menu button should be visible at 360px
+             (hidden on wider viewports) */
+          var menuBtn = doc.querySelector(".nav-toggle");
+          var shown = menuBtn ? getComputedStyle(menuBtn).display : "missing";
+          extra = " menu-button-display=" + shown;
         }
         document.getElementById("r-" + p).textContent =
           p + ": scrollWidth=" + sw + " iframeWidth=" + iw + " loaded=" + loaded + extra +

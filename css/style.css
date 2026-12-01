@@ -1,29 +1,18 @@
-/* ============================================================
-   Silverpine University — campus website stylesheet
-   Plain CSS, no frameworks. Sections:
-   1. Custom properties  2. Reset/base  3. Header & nav
-   4. Buttons  5. Hero & page headers  6. Stats  7. Cards
-   8. Tables  9. Forms  10. Timeline & FAQ  11. Footer
-   12. Responsive (<= 768px)
-   ============================================================ */
+/* Harambee University website styles (css/style.css)
+   Plain CSS only. No frameworks, no JavaScript.
+   Each rule sets its own colors, so you can change one part
+   of the page without touching anything else.
+   Sizes are in px. The two hero banners use vh, so their
+   height follows the window height.
+   Inside this file:
+   1. Reset and base styles     6. Cards
+   2. Header and navigation     7. Tables
+   3. Buttons                   8. Forms
+   4. Hero and page banners     9. Timeline and FAQ
+   5. Stats strip              10. Footer
+                               11. Small screens (up to 768px) */
 
-/* 1. Custom properties ---------------------------------------- */
-:root {
-  --navy: #1b2a4a;
-  --navy-light: #2c3f66;
-  --gold: #c9a227;
-  --gold-dark: #8a6d1a; /* 4.9:1 on white — WCAG AA for links */
-  --gray: #f4f6f8;
-  --gray-dark: #dde3ea;
-  --text: #26303d;
-  --white: #ffffff;
-  --max-width: 1100px;
-  --space: 1rem;
-  --radius: 8px;
-  --font: Arial, Helvetica, "Segoe UI", system-ui, sans-serif;
-}
-
-/* 2. Reset & base ---------------------------------------------- */
+/* 1. Reset and base styles */
 * {
   margin: 0;
   padding: 0;
@@ -31,11 +20,11 @@
 }
 
 body {
-  font-family: var(--font);
+  font-family: Arial, Helvetica, "Segoe UI", system-ui, sans-serif;
   font-size: 16px;
   line-height: 1.6;
-  color: var(--text);
-  background: var(--white);
+  color: #26303d;
+  background: #ffffff;
 }
 
 img {
@@ -45,7 +34,7 @@ img {
 }
 
 a {
-  color: var(--navy);
+  color: #1b2a4a;
 }
 
 ul {
@@ -53,35 +42,33 @@ ul {
 }
 
 .container {
-  max-width: var(--max-width);
-  margin: 0 auto;
   padding: 0 20px;
 }
 
 .section {
-  padding: 3rem 0;
+  padding: 48px 0;
 }
 
 .section-gray {
-  background: var(--gray);
+  background: #f4f6f8;
 }
 
 .section-title {
-  font-size: 1.75rem;
-  color: var(--navy);
-  margin-bottom: 0.5rem;
+  font-size: 28px;
+  color: #1b2a4a;
+  margin-bottom: 8px;
 }
 
 .section-intro {
   color: #55617a;
-  margin-bottom: 2rem;
+  margin-bottom: 32px;
   max-width: 60ch;
 }
 
-/* 3. Header & nav ---------------------------------------------- */
+/* 2. Header and navigation */
 .site-header {
-  background: var(--navy);
-  color: var(--white);
+  background: #1b2a4a;
+  color: #ffffff;
   position: sticky;
   top: 0;
   z-index: 100;
@@ -95,164 +82,204 @@ ul {
 }
 
 .logo {
-  color: var(--white);
+  color: #ffffff;
   text-decoration: none;
-  font-size: 1.25rem;
+  font-size: 20px;
   font-weight: bold;
   letter-spacing: 0.5px;
 }
 
 .logo span {
-  color: var(--gold);
+  color: #c9a227;
 }
 
 .nav-links {
   display: flex;
-  gap: 1.5rem;
+  gap: 24px;
 }
 
 .nav-links a {
-  color: var(--white);
+  color: #ffffff;
   text-decoration: none;
-  padding: 0.25rem 0;
+  padding: 4px 0;
   border-bottom: 2px solid transparent;
 }
 
 .nav-links a:hover {
-  border-bottom-color: var(--gold);
+  border-bottom-color: #c9a227;
 }
 
 .nav-links a.active {
-  color: var(--gold);
-  border-bottom-color: var(--gold);
+  color: #c9a227;
+  border-bottom-color: #c9a227;
 }
 
-/* Hamburger button — hidden on desktop, shown under 768px */
+/* The mobile menu needs no JavaScript. This checkbox is
+   hidden, and you reach it through the Menu button right
+   after it. While the box is checked, the rule near the
+   bottom of this file shows the nav links. */
+.nav-toggle-checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+/* Menu button. Hidden on big screens, shown on small screens */
 .nav-toggle {
   display: none;
   background: none;
-  border: 1px solid var(--white);
-  border-radius: var(--radius);
-  color: var(--white);
-  font-size: 1.25rem;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 16px;
   line-height: 1;
-  padding: 0.5rem 0.75rem;
+  padding: 8px 12px;
   cursor: pointer;
 }
 
-/* 4. Buttons ---------------------------------------------------- */
+/* Keyboard users tab to the hidden checkbox, so show the
+   focus ring on the Menu button they can see */
+.nav-toggle-checkbox:focus-visible + .nav-toggle {
+  outline: 2px solid #c9a227;
+}
+
+/* 3. Buttons */
 .btn {
   display: inline-block;
-  padding: 0.75rem 1.5rem;
-  border-radius: var(--radius);
+  padding: 12px 24px;
+  border-radius: 8px;
   text-decoration: none;
   font-weight: bold;
   border: 2px solid transparent;
   cursor: pointer;
-  font-size: 1rem;
+  font-size: 16px;
 }
 
 .btn-gold {
-  background: var(--gold);
-  color: var(--navy);
+  background: #c9a227;
+  color: #1b2a4a;
 }
 
 .btn-gold:hover {
-  background: var(--gold-dark);
+  background: #8a6d1a;
 }
 
 .btn-outline {
-  border-color: var(--white);
-  color: var(--white);
+  border-color: #ffffff;
+  color: #ffffff;
 }
 
 .btn-outline:hover {
-  background: var(--white);
-  color: var(--navy);
+  background: #ffffff;
+  color: #1b2a4a;
 }
 
-/* 5. Hero & page headers --------------------------------------- */
+/* 4. Hero and page banners */
 .hero {
   background:
     linear-gradient(rgba(27, 42, 74, 0.72), rgba(27, 42, 74, 0.72)),
     url("../images/campus-hero.jpg") center / cover no-repeat;
-  color: var(--white);
+  color: #ffffff;
   text-align: center;
-  padding: 5rem 0;
+  padding: 10vh 0;
 }
 
 .hero h1 {
-  font-size: 2.5rem;
-  margin-bottom: 1rem;
+  font-size: 40px;
+  margin-bottom: 16px;
 }
 
 .hero p {
-  font-size: 1.15rem;
+  font-size: 18px;
   max-width: 55ch;
-  margin: 0 auto 2rem;
+  margin: 0 auto 16px;
 }
 
-/* Smaller banner used by the four inner pages.
-   Each inner page sets --page-image with an inline style, e.g.
-   style="--page-image: url('../images/campus-main.jpg')" */
+.hero p:last-of-type {
+  margin-bottom: 32px;
+}
+
+/* Smaller banner for the four inner pages. Each page also
+   adds its own class (.page-hero-about and so on) with its
+   own photo */
 .page-hero {
-  background-color: var(--navy);
-  background-image:
-    linear-gradient(rgba(27, 42, 74, 0.75), rgba(27, 42, 74, 0.75)),
-    var(--page-image, none);
+  background-color: #1b2a4a;
   background-size: cover;
   background-position: center;
-  color: var(--white);
-  padding: 3rem 0;
+  color: #ffffff;
+  padding: 6vh 0;
 }
 
 .page-hero h1 {
-  font-size: 2rem;
-  margin-bottom: 0.5rem;
+  font-size: 32px;
+  margin-bottom: 8px;
 }
 
-/* Per-page hero photos. The URL lives here (not inline) because a
-   var() used in a rule resolves against THIS stylesheet's folder. */
-.page-hero-about     { --page-image: url("../images/campus-main.jpg"); }
-.page-hero-courses   { --page-image: url("../images/library.jpg"); }
-.page-hero-admissions { --page-image: url("../images/graduation.jpg"); }
-.page-hero-contact   { --page-image: url("../images/campus-gate.jpg"); }
+.page-hero p {
+  max-width: 60ch;
+}
 
-/* 6. Stats ------------------------------------------------------ */
+/* The banner photo for each page */
+.page-hero-about {
+  background-image:
+    linear-gradient(rgba(27, 42, 74, 0.75), rgba(27, 42, 74, 0.75)),
+    url("../images/campus-main.jpg");
+}
+
+.page-hero-courses {
+  background-image:
+    linear-gradient(rgba(27, 42, 74, 0.75), rgba(27, 42, 74, 0.75)),
+    url("../images/library.jpg");
+}
+
+.page-hero-admissions {
+  background-image:
+    linear-gradient(rgba(27, 42, 74, 0.75), rgba(27, 42, 74, 0.75)),
+    url("../images/graduation.jpg");
+}
+
+.page-hero-contact {
+  background-image:
+    linear-gradient(rgba(27, 42, 74, 0.75), rgba(27, 42, 74, 0.75)),
+    url("../images/campus-gate.jpg");
+}
+
+/* 5. Stats strip on the home page */
 .stats {
-  background: var(--gray);
-  padding: 2.5rem 0;
+  background: #f4f6f8;
+  padding: 40px 0;
 }
 
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 1rem;
+  gap: 16px;
   text-align: center;
 }
 
 .stat-number {
-  font-size: 2rem;
+  font-size: 32px;
   font-weight: bold;
-  color: var(--navy);
+  color: #1b2a4a;
 }
 
 .stat-label {
   color: #55617a;
-  font-size: 0.95rem;
+  font-size: 15px;
 }
 
-/* 7. Cards ------------------------------------------------------ */
+/* 6. Cards */
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.5rem;
+  gap: 24px;
 }
 
 .card {
-  border: 1px solid var(--gray-dark);
-  border-radius: var(--radius);
-  background: var(--white);
+  border: 1px solid #dde3ea;
+  border-radius: 8px;
+  background: #ffffff;
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -265,22 +292,22 @@ ul {
 }
 
 .card-body {
-  padding: 1.25rem;
+  padding: 20px;
   flex: 1;
 }
 
 .card h3 {
-  color: var(--navy);
-  margin-bottom: 0.5rem;
+  color: #1b2a4a;
+  margin-bottom: 8px;
 }
 
 .card p {
   color: #55617a;
-  margin-bottom: 1rem;
+  margin-bottom: 16px;
 }
 
 .card-link {
-  color: var(--gold-dark);
+  color: #8a6d1a;
   font-weight: bold;
   text-decoration: none;
 }
@@ -289,86 +316,87 @@ ul {
   text-decoration: underline;
 }
 
-/* Simple text card (no image) */
+/* A card with only text and no photo */
 .card-plain {
-  padding: 1.5rem;
+  padding: 24px;
 }
 
-/* 8. Tables ------------------------------------------------------ */
-/* Wrapper keeps wide tables usable on narrow screens without
-   forcing the page to scroll sideways. */
+/* 7. Tables */
+/* Wide tables sit inside this wrapper, so on a phone they
+   scroll sideways within the page instead of pushing the
+   whole page wider */
 .table-scroll {
   overflow-x: auto;
-  margin: 1.5rem 0;
+  margin: 24px 0;
 }
 
 .table {
   width: 100%;
   border-collapse: collapse;
-  background: var(--white);
+  background: #ffffff;
   margin: 0;
 }
 
 .table th,
 .table td {
-  border: 1px solid var(--gray-dark);
-  padding: 0.75rem 1rem;
+  border: 1px solid #dde3ea;
+  padding: 12px 16px;
   text-align: left;
 }
 
 .table th {
-  background: var(--navy);
-  color: var(--white);
+  background: #1b2a4a;
+  color: #ffffff;
 }
 
 .table tr:nth-child(even) td {
-  background: var(--gray);
+  background: #f4f6f8;
 }
 
 /* Small helpers used by the contact page */
 .subhead {
-  color: var(--navy);
+  color: #1b2a4a;
 }
 
 .spaced {
-  margin-top: 2rem;
+  margin-top: 32px;
 }
 
-/* 9. Forms ------------------------------------------------------ */
+/* 8. Forms */
 .form {
   max-width: 560px;
-  background: var(--white);
-  border: 1px solid var(--gray-dark);
-  border-radius: var(--radius);
-  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #dde3ea;
+  border-radius: 8px;
+  padding: 24px;
 }
 
 .form-group {
-  margin-bottom: 1rem;
+  margin-bottom: 16px;
 }
 
 .form-group label {
   display: block;
   font-weight: bold;
-  margin-bottom: 0.35rem;
-  color: var(--navy);
+  margin-bottom: 6px;
+  color: #1b2a4a;
 }
 
 .form-group input,
 .form-group select,
 .form-group textarea {
   width: 100%;
-  padding: 0.6rem 0.75rem;
-  border: 1px solid var(--gray-dark);
-  border-radius: var(--radius);
+  padding: 10px 12px;
+  border: 1px solid #dde3ea;
+  border-radius: 8px;
   font: inherit;
 }
 
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
-  outline: 2px solid var(--gold);
-  border-color: var(--gold);
+  outline: 2px solid #c9a227;
+  border-color: #c9a227;
 }
 
 .form-group textarea {
@@ -380,43 +408,21 @@ ul {
   color: #b3261e;
 }
 
-.error-text {
-  color: #b3261e;
-  font-size: 0.85rem;
-  margin-top: 0.25rem;
-  display: none;
-}
-
-.error-text.show {
-  display: block;
-}
-
-.success-text {
-  color: #1e7d32;
-  font-weight: bold;
-  margin-top: 1rem;
-  display: none;
-}
-
-.success-text.show {
-  display: block;
-}
-
-/* 10. Timeline & FAQ -------------------------------------------- */
+/* 9. Timeline and FAQ */
 .timeline {
   list-style: none;
-  border-left: 3px solid var(--gold);
-  padding-left: 1.5rem;
-  margin: 1.5rem 0;
+  border-left: 3px solid #c9a227;
+  padding-left: 24px;
+  margin: 24px 0;
 }
 
 .timeline li {
-  margin-bottom: 1.25rem;
+  margin-bottom: 20px;
 }
 
 .timeline .year {
   font-weight: bold;
-  color: var(--navy);
+  color: #1b2a4a;
 }
 
 .faq {
@@ -424,90 +430,109 @@ ul {
 }
 
 .faq details {
-  border: 1px solid var(--gray-dark);
-  border-radius: var(--radius);
-  background: var(--white);
-  margin-bottom: 0.75rem;
-  padding: 0.75rem 1rem;
+  border: 1px solid #dde3ea;
+  border-radius: 8px;
+  background: #ffffff;
+  margin-bottom: 12px;
+  padding: 12px 16px;
 }
 
 .faq summary {
   cursor: pointer;
   font-weight: bold;
-  color: var(--navy);
+  color: #1b2a4a;
 }
 
 .faq p {
-  margin-top: 0.5rem;
+  margin-top: 8px;
   color: #55617a;
 }
 
-/* News list on the homepage */
+/* News list on the home page, in the same kind of columns as the cards */
 .news-list {
   display: grid;
-  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
 }
 
 .news-item {
-  border-left: 4px solid var(--gold);
-  background: var(--gray);
-  padding: 1rem 1.25rem;
-  border-radius: 0 var(--radius) var(--radius) 0;
+  border-top: 4px solid #c9a227;
+  border-bottom: 4px solid #c9a227;
+  background: #f4f6f8;
+  padding: 16px 20px;
+  border-radius: 8px;
 }
 
 .news-date {
   color: #55617a;
-  font-size: 0.85rem;
+  font-size: 14px;
+  margin-bottom: 4px;
 }
 
-/* Figure with caption (image + credit) */
+.news-item h3 {
+  color: #1b2a4a;
+  margin-bottom: 8px;
+}
+
+/* Photo with a caption underneath */
 .figure {
-  margin: 1.5rem 0;
+  margin: 24px 0;
 }
 
 .figure img {
-  border-radius: var(--radius);
+  border-radius: 8px;
   width: 100%;
 }
 
 .figure figcaption {
   color: #55617a;
-  font-size: 0.85rem;
-  margin-top: 0.5rem;
+  font-size: 14px;
+  margin-top: 8px;
 }
 
-/* Two-column content row (text + image) */
+/* One row with text on one side and a photo on the other.
+   The text side gets more space than the photo */
 .split {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2rem;
+  grid-template-columns: 3fr 2fr;
+  gap: 32px;
   align-items: center;
 }
 
-/* 11. Footer ----------------------------------------------------- */
+.split .figure {
+  margin: 0;
+}
+
+@media (max-width: 992px) {
+  .split {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 10. Footer */
 .site-footer {
-  background: var(--navy);
-  color: var(--white);
-  padding: 2.5rem 0 1.5rem;
-  margin-top: 3rem;
+  background: #1b2a4a;
+  color: #ffffff;
+  padding: 40px 0 24px;
+  margin-top: 48px;
 }
 
 .footer-grid {
   display: grid;
   grid-template-columns: 2fr 1fr 1fr;
-  gap: 2rem;
+  gap: 32px;
 }
 
 .footer-grid h4 {
-  color: var(--gold);
-  margin-bottom: 0.75rem;
+  color: #c9a227;
+  margin-bottom: 12px;
 }
 
 .footer-grid a {
-  color: var(--white);
+  color: #ffffff;
   text-decoration: none;
   display: block;
-  padding: 0.15rem 0;
+  padding: 2px 0;
 }
 
 .footer-grid a:hover {
@@ -515,22 +540,22 @@ ul {
 }
 
 .footer-bottom {
-  border-top: 1px solid var(--navy-light);
-  margin-top: 2rem;
-  padding-top: 1rem;
+  border-top: 1px solid #2c3f66;
+  margin-top: 32px;
+  padding-top: 16px;
   text-align: center;
-  font-size: 0.85rem;
+  font-size: 14px;
   color: #c6cede;
 }
 
-/* 12. Responsive ------------------------------------------------- */
+/* 11. Small screens (up to 768px) */
 @media (max-width: 768px) {
   .nav-toggle {
     display: block;
   }
 
   .table {
-    font-size: 0.9rem;
+    font-size: 14px;
   }
 
   .nav-links {
@@ -539,24 +564,25 @@ ul {
     top: 64px;
     left: 0;
     right: 0;
-    background: var(--navy);
+    background: #1b2a4a;
     flex-direction: column;
     gap: 0;
-    padding: 0.5rem 20px 1rem;
+    padding: 8px 20px 16px;
   }
 
-  body.nav-open .nav-links {
+  /* A checked checkbox shows the menu links. No JavaScript here */
+  .nav-toggle-checkbox:checked ~ nav .nav-links {
     display: flex;
   }
 
   .nav-links a {
-    padding: 0.75rem 0;
-    border-bottom: 1px solid var(--navy-light);
+    padding: 12px 0;
+    border-bottom: 1px solid #2c3f66;
   }
 
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem;
+    gap: 24px;
   }
 
   .split {
@@ -565,10 +591,10 @@ ul {
 
   .footer-grid {
     grid-template-columns: 1fr;
-    gap: 1.5rem;
+    gap: 24px;
   }
 
   .hero h1 {
-    font-size: 1.8rem;
+    font-size: 28px;
   }
 }

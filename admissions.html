@@ -12,13 +12,14 @@
   <header class="site-header">
     <div class="container">
       <a class="logo" href="index.html">Harambee <span>University</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
+      <label class="nav-toggle" for="nav-toggle">Menu</label>
       <nav>
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="courses.html">Courses</a></li>
-          <li><a href="admissions.html">Admissions</a></li>
+          <li><a class="active" href="admissions.html">Admissions</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
@@ -29,7 +30,8 @@
     <section class="page-hero page-hero-admissions">
       <div class="container">
         <h1>Admissions</h1>
-        <p>Applications for the September 2026 intake are open until 31 August.</p>
+        <p>Applications for the September 2026 intake are open until 31 August. Apply through KUCCPS for a government-sponsored place, or straight to the Registrar for a self-sponsored one.</p>
+        <p>Scholarships from KSh 20,000 to KSh 100,000, HELB loans, and every step are set out below — no one should lose a place over fees.</p>
       </div>
     </section>
 
@@ -39,7 +41,7 @@
         <div class="card-grid">
           <article class="card card-plain">
             <h3>Diploma programmes</h3>
-            <p>KCSE certificate with a mean grade of C&ndash; or better.</p>
+            <p>KCSE certificate with a mean grade of C– or better.</p>
           </article>
           <article class="card card-plain">
             <h3>Bachelor's programmes</h3>
@@ -57,10 +59,10 @@
       <div class="container">
         <h2 class="section-title">How to apply</h2>
         <ul class="timeline">
-          <li><span class="year">Step 1</span> &mdash; Apply through KUCCPS for government-sponsored places, or directly to the Registrar for self-sponsored places.</li>
-          <li><span class="year">Step 2</span> &mdash; Upload your KCSE certificate (or degree transcripts for postgraduates), national ID or birth certificate, and passport photo.</li>
-          <li><span class="year">Step 3</span> &mdash; Pay the KSh 2,000 application fee (waived for bursary applicants).</li>
-          <li><span class="year">Step 4</span> &mdash; Receive your admission letter by email within three weeks of a complete file.</li>
+          <li><span class="year">Step 1</span> — Apply through KUCCPS for government-sponsored places, or directly to the Registrar for self-sponsored places.</li>
+          <li><span class="year">Step 2</span> — Upload your KCSE certificate (or degree transcripts for postgraduates), national ID or birth certificate, and passport photo.</li>
+          <li><span class="year">Step 3</span> — Pay the KSh 2,000 application fee (waived for bursary applicants).</li>
+          <li><span class="year">Step 4</span> — Receive your admission letter by email within three weeks of a complete file.</li>
         </ul>
         <p>International applicants add one step: a credential evaluation of foreign certificates.</p>
       </div>
@@ -115,7 +117,7 @@
           </details>
           <details>
             <summary>Do you offer scholarships?</summary>
-            <p>Yes &mdash; the Vice-Chancellor's entrance scholarships range from KSh 20,000 to KSh 100,000 a year. Many students also apply for loans and bursaries from the Higher Education Loans Board (HELB).</p>
+            <p>Yes — the Vice-Chancellor's entrance scholarships range from KSh 20,000 to KSh 100,000 a year. Many students also apply for loans and bursaries from the Higher Education Loans Board (HELB).</p>
           </details>
           <details>
             <summary>Can I transfer credits from another college?</summary>
@@ -131,22 +133,19 @@
 
     <section class="section">
       <div class="container">
-        <h2 class="section-title">Apply now (demo form)</h2>
-        <p class="section-intro">This form is for the assignment only &mdash; it checks your entries but does not send anything.</p>
-        <form class="form" data-validate novalidate>
+        <h2 class="section-title">Apply now</h2>
+        <form class="form">
           <div class="form-group">
             <label for="app-name">Full name <span class="required-star">*</span></label>
-            <input type="text" id="app-name" name="name" required aria-describedby="app-name-error">
-            <p class="error-text" id="app-name-error" role="alert"></p>
+            <input type="text" id="app-name" name="name" required>
           </div>
           <div class="form-group">
             <label for="app-email">Email <span class="required-star">*</span></label>
-            <input type="email" id="app-email" name="email" required aria-describedby="app-email-error">
-            <p class="error-text" id="app-email-error" role="alert"></p>
+            <input type="email" id="app-email" name="email" required>
           </div>
           <div class="form-group">
             <label for="app-program">Programme <span class="required-star">*</span></label>
-            <select id="app-program" name="program" required aria-describedby="app-program-error">
+            <select id="app-program" name="program" required>
               <option value="">Choose a programme</option>
               <option>Computer Science</option>
               <option>Business Administration</option>
@@ -155,15 +154,12 @@
               <option>Graphic Design</option>
               <option>Nursing</option>
             </select>
-            <p class="error-text" id="app-program-error" role="alert"></p>
           </div>
           <div class="form-group">
             <label for="app-message">Why this programme? <span class="required-star">*</span></label>
-            <textarea id="app-message" name="message" required aria-describedby="app-message-error"></textarea>
-            <p class="error-text" id="app-message-error" role="alert"></p>
+            <textarea id="app-message" name="message" required></textarea>
           </div>
           <button class="btn btn-gold" type="submit">Submit application</button>
-          <p class="form-status success-text" role="status"></p>
         </form>
       </div>
     </section>
@@ -174,7 +170,7 @@
       <div class="footer-grid">
         <div>
           <h4>Harambee University</h4>
-          <p>Karatina&ndash;Mukurwe-ini Road, P.O. Box 1013-10103,<br>Karatina, Nyeri County, Kenya<br>Elimu ni mwanga &mdash; education is light.</p>
+          <p>Karatina–Mukurwe-ini Road, P.O. Box 1013-10103,<br>Karatina, Nyeri County, Kenya<br>Elimu ni mwanga — education is light.</p>
         </div>
         <div>
           <h4>Quick links</h4>
@@ -189,11 +185,10 @@
         </div>
       </div>
       <div class="footer-bottom">
-        &copy; <span id="year">2026</span> Harambee University. Student assignment project &mdash; fictional institution.
+        © 2026 Harambee University.
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-</body>
+  </body>
 </html>

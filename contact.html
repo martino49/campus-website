@@ -12,14 +12,15 @@
   <header class="site-header">
     <div class="container">
       <a class="logo" href="index.html">Harambee <span>University</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
+      <label class="nav-toggle" for="nav-toggle">Menu</label>
       <nav>
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="courses.html">Courses</a></li>
           <li><a href="admissions.html">Admissions</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -29,7 +30,8 @@
     <section class="page-hero page-hero-contact">
       <div class="container">
         <h1>Contact us</h1>
-        <p>Admissions, general enquiries, and campus visits.</p>
+        <p>Admissions, general enquiries, and campus visits — our offices answer calls and emails Monday to Saturday.</p>
+        <p>Phone numbers, email addresses, office hours, and a message form are all on this page.</p>
       </div>
     </section>
 
@@ -37,7 +39,7 @@
       <div class="container split">
         <div>
           <h2 class="section-title">Find us</h2>
-          <p>Harambee University<br>Karatina&ndash;Mukurwe-ini Road<br>P.O. Box 1013-10103, Karatina, Nyeri County, Kenya</p>
+          <p>Harambee University<br>Karatina–Mukurwe-ini Road<br>P.O. Box 1013-10103, Karatina, Nyeri County, Kenya</p>
           <h3 class="subhead">Admissions office</h3>
           <p>Phone: <a href="tel:+254712345678">+254 712 345 678</a><br>Email: <a href="mailto:admissions@harambee.ac.ke">admissions@harambee.ac.ke</a></p>
           <h3 class="subhead">General enquiries</h3>
@@ -53,9 +55,9 @@
                 </tr>
               </thead>
               <tbody>
-                <tr><td>Monday &ndash; Thursday</td><td>8:30 &ndash; 17:00</td></tr>
-                <tr><td>Friday</td><td>8:30 &ndash; 15:30</td></tr>
-                <tr><td>Saturday</td><td>10:00 &ndash; 14:00 (campus visits)</td></tr>
+                <tr><td>Monday – Thursday</td><td>8:30 – 17:00</td></tr>
+                <tr><td>Friday</td><td>8:30 – 15:30</td></tr>
+                <tr><td>Saturday</td><td>10:00 – 14:00 (campus visits)</td></tr>
                 <tr><td>Sunday</td><td>Closed</td></tr>
               </tbody>
             </table>
@@ -66,7 +68,6 @@
             <img src="images/campus-gate.jpg" alt="A brightly painted university entrance gate">
             <figcaption>The main campus gate at Juja. Photo: Onsomu, CC BY-SA 4.0.</figcaption>
           </figure>
-          <p><strong>Note:</strong> an interactive map is out of scope for this assignment &mdash; this photo stands in for it. A linked map would normally sit here.</p>
         </div>
       </div>
     </section>
@@ -74,30 +75,24 @@
     <section class="section section-gray">
       <div class="container">
         <h2 class="section-title">Send a message</h2>
-        <p class="section-intro">This demo form checks your entries but does not send anything.</p>
-        <form class="form" data-validate novalidate>
+        <form class="form">
           <div class="form-group">
             <label for="c-name">Full name <span class="required-star">*</span></label>
-            <input type="text" id="c-name" name="name" required aria-describedby="c-name-error">
-            <p class="error-text" id="c-name-error" role="alert"></p>
+            <input type="text" id="c-name" name="name" required>
           </div>
           <div class="form-group">
             <label for="c-email">Email <span class="required-star">*</span></label>
-            <input type="email" id="c-email" name="email" required aria-describedby="c-email-error">
-            <p class="error-text" id="c-email-error" role="alert"></p>
+            <input type="email" id="c-email" name="email" required>
           </div>
           <div class="form-group">
             <label for="c-subject">Subject <span class="required-star">*</span></label>
-            <input type="text" id="c-subject" name="subject" required aria-describedby="c-subject-error">
-            <p class="error-text" id="c-subject-error" role="alert"></p>
+            <input type="text" id="c-subject" name="subject" required>
           </div>
           <div class="form-group">
             <label for="c-message">Message <span class="required-star">*</span></label>
-            <textarea id="c-message" name="message" required aria-describedby="c-message-error"></textarea>
-            <p class="error-text" id="c-message-error" role="alert"></p>
+            <textarea id="c-message" name="message" required></textarea>
           </div>
           <button class="btn btn-gold" type="submit">Send message</button>
-          <p class="form-status success-text" role="status"></p>
         </form>
       </div>
     </section>
@@ -108,7 +103,7 @@
       <div class="footer-grid">
         <div>
           <h4>Harambee University</h4>
-          <p>Karatina&ndash;Mukurwe-ini Road, P.O. Box 1013-10103,<br>Karatina, Nyeri County, Kenya<br>Elimu ni mwanga &mdash; education is light.</p>
+          <p>Karatina–Mukurwe-ini Road, P.O. Box 1013-10103,<br>Karatina, Nyeri County, Kenya<br>Elimu ni mwanga — education is light.</p>
         </div>
         <div>
           <h4>Quick links</h4>
@@ -123,11 +118,10 @@
         </div>
       </div>
       <div class="footer-bottom">
-        &copy; <span id="year">2026</span> Harambee University. Student assignment project &mdash; fictional institution.
+        © 2026 Harambee University.
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-</body>
+  </body>
 </html>

@@ -12,12 +12,13 @@
   <header class="site-header">
     <div class="container">
       <a class="logo" href="index.html">Harambee <span>University</span></a>
-      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
+      <label class="nav-toggle" for="nav-toggle">Menu</label>
       <nav>
         <ul class="nav-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="courses.html">Courses</a></li>
+          <li><a class="active" href="courses.html">Courses</a></li>
           <li><a href="admissions.html">Admissions</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -29,7 +30,8 @@
     <section class="page-hero page-hero-courses">
       <div class="container">
         <h1>Courses & programmes</h1>
-        <p>Eighty programmes across six departments &mdash; diploma, bachelor's, and master's.</p>
+        <p>Eighty programmes across six departments — diploma, bachelor's, and master's — each mixing core theory with a project course in the final year.</p>
+        <p>Working labs, industry attachment, and small classes: find the programme that fits your path.</p>
       </div>
     </section>
 
@@ -43,7 +45,7 @@
             <div class="card-body">
               <h3>Computer Science</h3>
               <p>Diploma, BSc, and MSc. Tracks in software engineering, data science, and cybersecurity. Industry attachment and a final-year capstone project.</p>
-              <a class="card-link" href="admissions.html">Entry requirements &rarr;</a>
+              <a class="card-link" href="admissions.html">Entry requirements →</a>
             </div>
           </article>
           <article class="card">
@@ -51,7 +53,7 @@
             <div class="card-body">
               <h3>Business Administration</h3>
               <p>BBA and MBA programmes covering accounting, marketing, and entrepreneurship, taught partly in the Harambee Innovation Hub incubator.</p>
-              <a class="card-link" href="admissions.html">Entry requirements &rarr;</a>
+              <a class="card-link" href="admissions.html">Entry requirements →</a>
             </div>
           </article>
           <article class="card">
@@ -59,7 +61,7 @@
             <div class="card-body">
               <h3>Education</h3>
               <p>The founding department. BEd Arts and BEd Science with teaching practice in partner schools from year two.</p>
-              <a class="card-link" href="admissions.html">Entry requirements &rarr;</a>
+              <a class="card-link" href="admissions.html">Entry requirements →</a>
             </div>
           </article>
           <article class="card">
@@ -67,7 +69,7 @@
             <div class="card-body">
               <h3>Engineering</h3>
               <p>BEng in civil, mechanical, and electrical engineering. First-year students join the bridge-building competition.</p>
-              <a class="card-link" href="admissions.html">Entry requirements &rarr;</a>
+              <a class="card-link" href="admissions.html">Entry requirements →</a>
             </div>
           </article>
           <article class="card">
@@ -75,7 +77,7 @@
             <div class="card-body">
               <h3>Graphic Design</h3>
               <p>BFA in graphic design and digital media. Studio courses run in the Cedar Arts Building with a public year-end exhibition.</p>
-              <a class="card-link" href="admissions.html">Entry requirements &rarr;</a>
+              <a class="card-link" href="admissions.html">Entry requirements →</a>
             </div>
           </article>
           <article class="card">
@@ -83,7 +85,7 @@
             <div class="card-body">
               <h3>Nursing</h3>
               <p>BSc Nursing with clinical rotations at Karatina County Referral Hospital from the second semester.</p>
-              <a class="card-link" href="admissions.html">Entry requirements &rarr;</a>
+              <a class="card-link" href="admissions.html">Entry requirements →</a>
             </div>
           </article>
         </div>
@@ -145,15 +147,15 @@
         <div class="card-grid">
           <article class="card card-plain">
             <h3>Dr. Kevin Otieno</h3>
-            <p>Computer Science &mdash; leads the cybersecurity lab; co-author of two open textbooks.</p>
+            <p>Computer Science — leads the cybersecurity lab; co-author of two open textbooks.</p>
           </article>
           <article class="card card-plain">
             <h3>Prof. Amina Noor</h3>
-            <p>Graphic Design &mdash; runs the year-end student exhibition; former art director.</p>
+            <p>Graphic Design — runs the year-end student exhibition; former art director.</p>
           </article>
           <article class="card card-plain">
             <h3>Dr. Alice Chebet</h3>
-            <p>Environmental Engineering &mdash; directs the river-restoration research project.</p>
+            <p>Environmental Engineering — directs the river-restoration research project.</p>
           </article>
         </div>
       </div>
@@ -165,7 +167,7 @@
       <div class="footer-grid">
         <div>
           <h4>Harambee University</h4>
-          <p>Karatina&ndash;Mukurwe-ini Road, P.O. Box 1013-10103,<br>Karatina, Nyeri County, Kenya<br>Elimu ni mwanga &mdash; education is light.</p>
+          <p>Karatina–Mukurwe-ini Road, P.O. Box 1013-10103,<br>Karatina, Nyeri County, Kenya<br>Elimu ni mwanga — education is light.</p>
         </div>
         <div>
           <h4>Quick links</h4>
@@ -180,11 +182,10 @@
         </div>
       </div>
       <div class="footer-bottom">
-        &copy; <span id="year">2026</span> Harambee University. Student assignment project &mdash; fictional institution.
+        © 2026 Harambee University.
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-</body>
+  </body>
 </html>
