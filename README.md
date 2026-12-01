@@ -1,8 +1,8 @@
 # Harambee University — Campus Website
 
 A 5-page campus website for the Web Development assignment, built with plain
-HTML, CSS, and a small amount of vanilla JavaScript. No frameworks, no build
-step, no internet connection needed at runtime.
+HTML and CSS only — no JavaScript, no frameworks, no build step, no internet
+connection needed at runtime.
 
 Harambee University is a fictional Kenyan university (Karatina, Nyeri County)
 created for this assignment. Motto: *Elimu ni nguvu* — education is strength.
@@ -24,10 +24,11 @@ straight from the file system.
 
 ## Files
 
-- `css/style.css` — the only stylesheet (colors, layout, responsive rules)
-- `js/main.js` — mobile menu, footer year, active nav link, stat counters, form validation
+- `css/style.css` — the only stylesheet (layout, responsive rules; every rule sets its own colors)
 - `images/` — photos (see `IMAGE-CREDITS.md` for licenses)
 - `docs/spec.md` — the assignment specification this site was built from
+- `docs/project-documentation.md` — the project report: objectives, design
+  decisions, accessibility, testing (Word version: `docs/project-documentation.docx`)
 - `docs/superpowers/plans/2026-11-27-campus-website.md` — the implementation plan
 
 ## Customizing for your own school
@@ -38,16 +39,19 @@ straight from the file system.
 2. Edit the text in each page's `<main>` section — the structure stays the same.
 3. To change the county, tuition figures (KSh), or KCSE grade requirements, see
    `about.html`, `admissions.html`, and `courses.html`.
-4. To change colors, edit the CSS custom properties at the top of `css/style.css`
-   (`--navy`, `--gold`, `--gray`).
-5. Swap the photos in `images/` and update `IMAGE-CREDITS.md` accordingly.
+4. To change a color, edit the rule that uses it. Each rule in `css/style.css`
+   carries its own colors (no `:root` variables) — for example the header navy
+   `#1b2a4a` sits on `.site-header`. Search for the hex value to find every
+   rule that uses it.
+5. The nav link for the current page carries `class="active"` and the footer
+   shows the year `2026` — both are plain text, one per page, no script needed.
+6. Swap the photos in `images/` and update `IMAGE-CREDITS.md` accordingly.
 
 ## Tools (no install needed)
 
 ```bash
 node tools/check-refs.js          # every linked file exists (incl. CSS url())
-node tools/check-consistency.js   # same header/footer/nav on all 5 pages
-node tools/form-selftest.html     # open in a browser: tests form validation
-node tools/iframe-360-check.html  # open in a browser: 360px overflow + hamburger test
+node tools/check-consistency.js   # same header/footer/nav on all 5 pages, no <script> tags
+node tools/iframe-360-check.html  # open in a browser: 360px overflow + menu button check
 pwsh tools/resize-images.ps1      # shrink photos over 1600px wide (idempotent)
 ```

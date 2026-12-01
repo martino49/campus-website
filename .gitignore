@@ -1,0 +1,4 @@
+.superpowers/
+
+# Word lock files (created while a .docx document is open)
+~$*
