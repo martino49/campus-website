@@ -54,7 +54,7 @@ campus. Each page's alt text describes what the photo actually shows.
 | `campus-hero.jpg` | index.html hero (CSS background) | Aerial view of Strathmore University Keri campus, Strathmore University Kenya, CC BY-SA 4.0 (Wikimedia Commons) |
 | `campus-main.jpg` | about.html hero + figure | Strathmore University Student Centre, Strathmore University Kenya, CC BY-SA 4.0 (Wikimedia Commons) |
 | `students-campus.jpg` | index.html (admissions card) | Students, Wayamo Foundation, CC BY-SA 2.0 (Flickr) |
-| `orientation.jpg` | about.html (campus life), courses.html (Education) | Tree Planting Day at Chiromo Campus, Aaron.odanga, CC BY-SA 4.0 (Wikimedia Commons) |
+| `orientation.jpg` | about.html (campus life) | Tree Planting Day at Chiromo Campus, Aaron.odanga, CC BY-SA 4.0 (Wikimedia Commons) |
 | `library.jpg` | courses.html hero | JKUAT Juja Campus Main Library, Stephenwanjau, CC BY-SA 3.0 (Wikimedia Commons) |
 | `lecture-hall.jpg` | index.html (campus life) | University cross-culture Week heritage presentation, Joseph, CC BY-SA 4.0 (Wikimedia Commons) |
 | `graduation.jpg` | admissions.html hero, index.html (admissions), courses.html (Business) | SICSS Nairobi 2026 group photo, Queen Asali, CC BY-SA 4.0 (Wikimedia Commons) |
@@ -65,7 +65,7 @@ campus. Each page's alt text describes what the photo actually shows.
 | `prog-classroom.jpg` | courses.html (Education) | Outreach Program at Pro Arte classroom, U.S. Embassy South Africa, CC0 1.0 (Rawpixel) |
 | `prog-lab.jpg` | courses.html (Nursing) | USAMRUK microscopy training, US Army Africa, CC BY 2.0 (Flickr) |
 
-Photos are downscaled to at most 1600px wide (`tools/resize-images.ps1`) so the whole site stays about 3 MB and runs offline. Full attribution strings are in `IMAGE-CREDITS.md`, and a credits line appears in the footer of every page.
+Photos are downscaled to at most 1600px wide (`tools/resize-images.ps1`) so the whole site stays under 5 MB (measured 4.86 MB on 2026-12-05) and runs offline. Full attribution strings are in `IMAGE-CREDITS.md`, and a credits line appears in the footer of every page.
 
 ## 7. Non-Functional Requirements
 

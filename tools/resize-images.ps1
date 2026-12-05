@@ -9,13 +9,9 @@ Add-Type -AssemblyName System.Drawing
 
 $maxWidth = 1600
 $quality = 80
-$files = @(
-  "images/campus-main.jpg",
-  "images/campus-gate.jpg",
-  "images/graduation.jpg",
-  "images/lecture-hall.jpg",
-  "images/library.jpg"
-)
+# Scan the whole directory: a hardcoded list silently skipped campus-hero.jpg
+# when it was added, which is how a 2000px image shipped.
+$files = Get-ChildItem -Path "images" -Filter *.jpg -File | ForEach-Object { $_.FullName }
 
 $encoder = [System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() |
   Where-Object { $_.FormatDescription -eq "JPEG" }

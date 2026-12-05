@@ -5,7 +5,7 @@ HTML and CSS only — no JavaScript, no frameworks, no build step, no internet
 connection needed at runtime.
 
 Harambee University is a fictional Kenyan university (Karatina, Nyeri County)
-created for this assignment. Motto: *Elimu ni nguvu* — education is strength.
+created for this assignment. Motto: *Elimu ni mwanga* — education is light.
 
 ## How to open
 
